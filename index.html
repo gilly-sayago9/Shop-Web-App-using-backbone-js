@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Backbone.js Shop</title>
+   <link rel="icon" href="img/omay.jpg" type="image/x-icon">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.13.6/underscore-min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/backbone.js/1.5.0/backbone-min.js"></script>
@@ -47,6 +48,17 @@
     </div>
 
   </div>
+<!-- Edit Product Modal -->
+<div id="edit-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-modal">&times;</span>
+    <h3>Edit Product</h3>
+    <input id="edit-p-name" placeholder="Product Name" />
+    <input id="edit-p-price" type="number" placeholder="Price" />
+    <input id="edit-p-img-file" type="file" accept="image/*" />
+    <button id="save-edit-product">Save Changes</button>
+  </div>
+</div>
 
    <script src="app.js".js></script>
 </body>

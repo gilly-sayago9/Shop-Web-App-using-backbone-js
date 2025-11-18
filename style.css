@@ -129,3 +129,51 @@ background-color: rgba(255, 255, 255, 0); /* fully transparent */
 .volume-control img:hover {
   transform: scale(1.2); /* subtle hover animation */
 }
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; 
+  z-index: 100; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  overflow: auto; 
+  background-color: rgba(0,0,0,0.5); /* semi-transparent background */
+}
+
+.modal-content {
+  background-color: #f1f6ff;
+  margin: 10% auto; /* center vertically */
+  padding: 20px;
+  border: 2px solid #1a4fcc;
+  width: 300px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#close-modal {
+  color: #1a4fcc;
+  float: right;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#close-modal:hover {
+  color: #003fb8;
+}
+.shop-item {
+  border: 1px solid #bcd3ff;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 12px;
+  background-color: #ffffffcc; /* slight transparency for aesthetic */
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.shop-item img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 5px;
+}

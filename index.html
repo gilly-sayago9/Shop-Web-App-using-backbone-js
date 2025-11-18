@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Backbone.js Shop</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.13.6/underscore-min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/backbone.js/1.5.0/backbone-min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <h1 class="transparent-header">Backbone.js Shop <img src="img/mambo.gif" style="height:200px; vertical-align:middle; margin-left:10px;" /></h1>
+  <div class="container">
+<div class="volume-control">
+  <img id="volume-icon" src="img/volume-off.png" alt="Click Me!" />
+  <audio id="bg-audio" src="audio/ok.mp3" loop muted></audio>
+</div>
+    <!-- PRODUCT MANAGEMENT -->
+    <div class="box">
+      <h2>Products <img src="img/g1.gif" style="height:100px; vertical-align:middle; margin-left:10px;" /></h2>
+      <div id="product-list"></div>
+
+      <h3>Add / Update Product</h3>
+      <input id="p-name" placeholder="Product Name" />
+      <input id="p-price" type="number" placeholder="Price" />
+      <input id="p-img-file" type="file" accept="image/*" />
+      <button id="add-product">Add Product</button>
+    </div>
+
+    <!-- SHOP VIEW -->
+    <div class="box">
+    <h2>Shop <img src="img/g2.gif" style="height:100px; vertical-align:middle; margin-left:10px;" /></h2>
+      <div id="shop-list"></div>
+    </div>
+
+    <!-- CLIENT MANAGEMENT -->
+    <div class="box">
+     <h2>Clients <img src="img/g3.gif" style="height:100px; vertical-align:middle; margin-left:10px;" /></h2>
+      <div id="client-list"></div>
+
+      <h3>Add Client</h3>
+      <input id="c-name" placeholder="Client Name" />
+      <input id="c-card" placeholder="Card Details" />
+      <input id="c-address" placeholder="Address" />
+      <button id="add-client">Add Client</button>
+    </div>
+
+  </div>
+
+   <script src="app.js".js></script>
+</body>
+</html>

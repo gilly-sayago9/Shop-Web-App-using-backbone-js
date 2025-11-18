@@ -1,0 +1,131 @@
+ body {
+ font-family: Poppins, Arial;
+  margin: 0;
+  background: url('img/bgg.jpg') no-repeat center 80%; /* shift up 20% */
+  background-size: cover;
+}
+
+
+.transparent-header {
+text-align: center;
+padding: 20px 0;
+color: #1a4fcc;
+background-color: rgba(255, 255, 255, 0); /* fully transparent */
+}
+
+ h1 {
+     text-align: center;
+     padding: 20px 0;
+     color: #1a4fcc;
+ }
+
+ .container {
+     display: flex;
+     gap: 30px;
+     justify-content: center;
+    padding: -9px 20px;
+     flex-wrap: wrap;
+     padding-top: -10px;
+ }
+
+ .box {
+     background: white;
+     border: 2px solid #bcd3ff;
+     padding: 20px;
+     width: 320px;
+     border-radius: 14px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+     transition: 0.3s ease;
+ }
+
+ .box:hover {
+     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+     transform: translateY(-3px);
+ }
+
+ h2 {
+     margin-top: 0;
+     color: #1a4fcc;
+ }
+
+ h3 {
+     color: #3b6ee0;
+     margin-top: 15px;
+ }
+
+ input,
+ button {
+     margin-top: 8px;
+     width: 100%;
+     padding: 12px;
+     font-size: 15px;
+     border-radius: 8px;
+     border: 1px solid #a8c1ff;
+     outline: none;
+     box-sizing: border-box;
+ }
+
+ input:focus {
+     border-color: #1a4fcc;
+     box-shadow: 0 0 4px rgba(26, 79, 204, 0.5);
+ }
+
+ button {
+     background: #1a4fcc;
+     color: white;
+     cursor: pointer;
+     border: none;
+     font-weight: bold;
+     transition: 0.2s;
+ }
+
+ button:hover {
+     background: #003fb8;
+ }
+
+ .product-item,
+ .client-item {
+     margin-bottom: 12px;
+     border-bottom: 1px solid #e3e9ff;
+     padding-bottom: 12px;
+ }
+
+ img {
+     max-width: 100%;
+     height: auto;
+     border-radius: 10px;
+     margin-top: 8px;
+ }
+
+ input[type=file]::file-selector-button {
+     background: #1a4fcc;
+     color: white;
+     border: none;
+     padding: 10px 14px;
+     border-radius: 8px;
+     cursor: pointer;
+     font-weight: bold;
+     margin-right: 10px;
+     transition: 0.2s;
+ }
+
+ input[type=file]::file-selector-button:hover {
+     background: #003fb8;
+ }
+ .volume-control {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  cursor: pointer;
+  z-index: 1000; /* stays above other elements */
+}
+
+.volume-control img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.2s;
+}
+
+.volume-control img:hover {
+  transform: scale(1.2); /* subtle hover animation */
+}
